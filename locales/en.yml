@@ -1,0 +1,28 @@
+aboutTitle: About
+aboutDescription: About this extension
+aboutVersion: Extension version {version}
+generalTitle: General
+generalDescription: Manage general extension settings
+extensionEnable: Extension Enable
+enabled: Enabled
+disabled: Disabled
+disableExtension: Disable the extension
+enableExtension: Enable the extension
+toggleDescription: Toggle the extension on or off. When disabled, all features will be paused.
+menuGeneral: General
+menuSites: Sites
+menuAbout: About
+add: Add
+adding: Adding...
+sitesTitle: Site-specific Settings
+sitesDescription: Enable/disable extension per domain (exact match)
+domainPlaceholder: Domain (e.g., github.com)
+noSitesAdded: No site-specific rules added.
+saveChanges: Save Changes
+sitesSaved: Site settings saved successfully!
+domainRequired: Domain required
+domainExists: Domain already exists
+extension: Extension
+on: ON
+off: OFF
+openSettings: Open Settings
